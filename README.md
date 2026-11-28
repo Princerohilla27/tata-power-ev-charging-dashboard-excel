@@ -1,4 +1,4 @@
-# tata-power-ev-charging-dashboard-excel
+# TATA-Power-EV-Charging-Dashboard-Excel
 Excel dashboard analyzing EV charging infrastructure across Bengaluru districts using PivotTables, Power Pivot and DAX
 An end-to-end Excel analysis of Tata Power's Bengaluru EV charging network and proposed expansion projects, covering business performance, station utilization, customer behaviour and financial viability. Built as a WSCube Tech milestone case study.
 
@@ -31,10 +31,6 @@ Analyze the charging network and proposed expansion projects to find operational
 
 ## Recommendation
 Prioritize expansion where demand is strongest, returns are attractive and infrastructure gaps are highest: Jayanagar, Rajajinagar and Indiranagar for demand; Bommanahalli, Banashankari and Marathahalli for ROI.
-
-## Dashboard Preview
-![Dashboard Overview](screenshots/dashboard-overview.png)
-![Dashboard Filters](screenshots/dashboard-filters.png)
 
 ## Files
 - `EV_Charging_Dashboard.xlsx` : interactive dashboard and data model (download and open in Excel)
