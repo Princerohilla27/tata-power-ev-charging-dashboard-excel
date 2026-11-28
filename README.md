@@ -37,4 +37,4 @@ Prioritize expansion where demand is strongest, returns are attractive and infra
 - `docs/` : project presentation (PDF)
 
 ## Author
-Prince Rohilla | [LinkedIn](https://linkedin.com/in/Prince .)
+Prince Rohilla | [LinkedIn](https://linkedin.com/in/princerohilla1327)
